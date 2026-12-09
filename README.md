@@ -1,5 +1,6 @@
 # Predicting U.S. Congressional Voting Behavior
 **APPLICATION LIVE ON https://predicting-us-congressional-voting.streamlit.app**
+
 **Does a legislator’s own voting history help predict their next vote once we already know their party and the question being voted on?** This project tests that question using U.S. House and Senate roll calls from [Voteview](https://voteview.com/data). It compares a recent-party voting rule, gradient-boosted decision trees, and a small neural network. Each learned model is trained twice on the same votes, first with political and vote context alone, then with four additional features describing the individual legislator.
 
 On the reserved 119th-Congress test, personal history raised the House neural network’s accuracy from **85.28% to 86.56%**, bringing it level with the party rule. In the Senate, the history network reached **85.11%**, ahead of the party rule’s **80.67%**, although the context-only network already achieved **84.97%**. The experiment therefore asks two separate questions: how much personalization helps a given model, and how well that model performs against a simple forecast.
