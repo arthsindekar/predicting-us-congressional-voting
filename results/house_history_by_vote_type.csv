@@ -1,0 +1,122 @@
+congress,vote_question,votes,net_correct,contribution_pp
+116,Election of the Speaker,430,3,0.0007566166122743391
+116,On Agreeing to Article I of the Resolution,427,0,0.0
+116,On Agreeing to Article II of the Resolution,427,0,0.0
+116,On Agreeing to Title I of the Resolution,431,0,0.0
+116,On Agreeing to Title II of the Resolution,430,0,0.0
+116,On Agreeing to Title III of the Resolution,427,0,0.0
+116,On Agreeing to the Amendment,147690,-4417,-1.113991858805252
+116,On Agreeing to the Buck of Colorado Amendment to the Title,411,114,0.028751431266424887
+116,On Agreeing to the Conference Report,1266,3,0.0007566166122743391
+116,On Agreeing to the Massie of Kentucky Amendment to the Title,431,-6,-0.0015132332245486782
+116,On Agreeing to the Resolution,39512,398,0.10037780389506232
+116,On Approving the Journal,5531,131,0.03303892540264614
+116,On Closing Portions of the Conference,815,0,0.0
+116,"On Concurring in Senate Amdt with Amdt (Except Divisions B, C, E, and F)",412,78,0.019672031919132818
+116,"On Concurring in Senate Amdt with Portion of Amdt Comprising of Divisions B, C, E, and F",412,-147,-0.03707421400144262
+116,On Concurring in the Senate Amdt with Amdt Specified in Section 4(a) of H. Res. 811,403,0,0.0
+116,On Concurring in the Senate Amdt with Amdt Specified in Section 4(a) of H. Res. 891,416,0,0.0
+116,On Concurring in the Senate Amdt with Amdt Specified in Section 4(b) of H. Res. 811,402,0,0.0
+116,On Concurring in the Senate Amdt with Amdt Specified in Section 4(b) of H. Res. 891,415,0,0.0
+116,On Consideration of the Resolution,414,0,0.0
+116,On Motion that the Committee Rise,399,0,0.0
+116,On Motion to Adjourn,1832,-39,-0.009836015959566409
+116,On Motion to Commit with Instructions,1261,-72,-0.018158798694584137
+116,On Motion to Concur in the Senate Amendment,407,147,0.03707421400144262
+116,On Motion to Concur in the Senate Amendment with an Amendment,1258,-1,-0.0002522055374247797
+116,On Motion to Concur in the Senate Amendments,417,0,0.0
+116,On Motion to Concur in the Senate Amendments with an Amendment,421,0,0.0
+116,On Motion to Disagree to the Senate Amendments and Request a Conference,406,0,0.0
+116,On Motion to Instruct Conferees,417,0,0.0
+116,On Motion to Proceed in Order,421,-187,-0.047162435498433804
+116,On Motion to Recommit,828,175,0.04413596904933645
+116,On Motion to Recommit with Instructions,30889,-139,-0.03505656970204438
+116,On Motion to Strike Words from the Record,422,168,0.04237053028736299
+116,On Motion to Suspend the Rules and Agree,2847,-12,-0.0030264664490973563
+116,"On Motion to Suspend the Rules and Agree, As Amended",799,-327,-0.08247121073790296
+116,"On Motion to Suspend the Rules and Agree, as Amended",3286,0,0.0
+116,On Motion to Suspend the Rules and Concur in the Senate Amendment,805,0,0.0
+116,On Motion to Suspend the Rules and Pass,32358,223,0.056241834845725876
+116,"On Motion to Suspend the Rules and Pass, as Amended",35941,-693,-0.17477843743537233
+116,On Motion to Table,3303,-413,-0.10416088695643401
+116,On Motion to Table the Motion to Refer,427,0,0.0
+116,On Ordering the Previous Question,29571,71,0.017906593157159357
+116,On Ordering the Previous Question on the Amendment and the Resolution,847,271,0.0683477006421153
+116,On Passage,42596,181,0.04564920227388512
+116,"On Passage, Objections of the President to the Contrary Notwithstanding",838,5,0.0012610276871238984
+116,"Passage, Objections of the President Not Withstanding",411,-14,-0.0035308775239469158
+116,Table Appeal of the Ruling of the Chair,410,0,0.0
+116,Table Motion to Reconsider,1583,-1,-0.0002522055374247797
+117,Election of the Speaker,427,0,0.0
+117,On Agreeing to the Amendment,81744,-821,-0.1952734780085435
+117,On Agreeing to the Objection,844,0,0.0
+117,On Agreeing to the Resolution,38127,-518,-0.1232054343586182
+117,"On Concurring in Senate Amdt with Amdt (Divisions B,C,F,X,Z, titles 2&3 of Division N)",430,0,0.0
+117,On Concurring in Senate Amdt with Amdt (Remaining Divisions),431,1,0.0002378483288776413
+117,On Concurring in the Senate Amendments to the House Amendment,427,0,0.0
+117,On Consideration of the Resolution,427,-32,-0.0076111465240845215
+117,On Motion to Adjourn,6961,-1176,-0.2797096347601062
+117,On Motion to Commit,1287,9,0.0021406349598987718
+117,On Motion to Commit with Instructions,420,0,0.0
+117,On Motion to Concur in the Senate Adt to the House Adt to the Senate Adt,856,-22,-0.005232663235308108
+117,On Motion to Concur in the Senate Amendment,2579,-30,-0.0071354498663292396
+117,On Motion to Concur in the Senate Amendment With An Amendment,423,0,0.0
+117,On Motion to Concur in the Senate Amendment with an Amendment,425,210,0.04994814906430468
+117,On Motion to Instruct Conferees,425,0,0.0
+117,On Motion to Recommit,24588,-1261,-0.2999267427147057
+117,On Motion to Suspend the Rules and Agree,2112,0,0.0
+117,On Motion to Suspend the Rules and Agree to the Resolution,1275,20,0.004756966577552826
+117,"On Motion to Suspend the Rules and Agree, As Amended",426,0,0.0
+117,"On Motion to Suspend the Rules and Agree, as Amended",3368,0,0.0
+117,On Motion to Suspend the Rules and Concur in the Senate Amendment,2944,-5,-0.0011892416443882066
+117,On Motion to Suspend the Rules and Pass,78825,223,0.05304017733971401
+117,On Motion to Suspend the Rules and Pass Certain Bills,4239,84,0.01997925962572187
+117,On Motion to Suspend the Rules and Pass Certain Bills and Agree to Certain Resolutions,1255,123,0.02925534445194988
+117,On Motion to Suspend the Rules and Pass Certain Bills and Agree to a Resolution,854,0,0.0
+117,On Motion to Suspend the Rules and Pass Certain Bills and Concur in a Senate Amendment,429,-3,-0.0007135449866329239
+117,On Motion to Suspend the Rules and Pass Certain Bills and Concur in the Senate Amendments,423,-46,-0.0109410231283715
+117,"On Motion to Suspend the Rules and Pass, as Amended",68590,-82,-0.019503562967966587
+117,On Motion to Table,1687,0,0.0
+117,On Motion to Table the Motion to Postpone to a Day Certain,418,0,0.0
+117,On Ordering the Previous Question,28765,0,0.0
+117,On Passage,54876,-464,-0.11036162459922556
+117,On Retaining Title I,427,0,0.0
+117,On Retaining Title II,423,0,0.0
+117,On Retaining Title III,420,0,0.0
+117,On Retaining Title IV,425,0,0.0
+117,On Retaining Title V,427,0,0.0
+117,On Retaining Title VI,427,0,0.0
+117,On Retaining Title VII,427,0,0.0
+117,On the Motion to Suspend the Rules and Concur in the Senate Amendment,837,-10,-0.002378483288776413
+117,Table Motion to Reconsider,4050,0,0.0
+117,Table Motion to Reconsider First Divided Question,427,0,0.0
+117,Table Motion to Reconsider Second Divided Question,429,0,0.0
+117,Table Motion to Refer,410,0,0.0
+118,Election of the Speaker,8209,8,0.0015486138937767014
+118,On Agreeing to the Amendment,231683,23923,4.630936272602503
+118,On Agreeing to the Resolution,38130,-96,-0.01858336672532042
+118,"On Agreeing to the Resolution, as Amended",2950,0,0.0
+118,On Closing Portions of the Conference,420,0,0.0
+118,On Consideration of the Resolution,407,0,0.0
+118,On Motion to Adjourn,2485,2,0.00038715347344417536
+118,On Motion to Commit,430,0,0.0
+118,On Motion to Concur in the Senate Amendment with an Amendment,421,13,0.0025164975773871398
+118,On Motion to Instruct Conferees,419,-3,-0.0005807302101662631
+118,On Motion to Recommit,32446,3297,0.6382225009727232
+118,On Motion to Reconsider,838,0,0.0
+118,On Motion to Refer,2059,197,0.03813461713425127
+118,On Motion to Suspend the Rules and Agree,7801,0,0.0
+118,On Motion to Suspend the Rules and Agree to the Conference Report,428,98,0.018970520198764593
+118,"On Motion to Suspend the Rules and Agree to the Resolution, as Amended",421,-4,-0.0007743069468883507
+118,"On Motion to Suspend the Rules and Agree, As Amended",416,0,0.0
+118,"On Motion to Suspend the Rules and Agree, as Amended",3658,0,0.0
+118,On Motion to Suspend the Rules and Concur in the Senate Amendment,1638,0,0.0
+118,On Motion to Suspend the Rules and Concur in the Senate Amendments,405,0,0.0
+118,On Motion to Suspend the Rules and Pass,29281,-2,-0.00038715347344417536
+118,"On Motion to Suspend the Rules and Pass, as Amended",53690,36,0.006968762521995157
+118,On Motion to Table,3337,186,0.03600527303030831
+118,On Motion to go to Conference,420,-133,-0.02574570598403766
+118,On Ordering the Previous Question,26917,-703,-0.13608444591562766
+118,On Passage,63960,-26,-0.0050329951547742795
+118,"Passage, Objections of the President To The Contrary Notwithstanding",2935,0,0.0
+118,Table Motion to Reconsider,387,0,0.0

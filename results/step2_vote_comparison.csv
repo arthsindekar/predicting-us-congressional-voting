@@ -1,0 +1,146 @@
+chamber,breakdown,votes,fixes,harmful_changes,net,congress,strength,vote_question
+House,overall,1333529,77483,146475,-68992,,,
+House,congress,396502,24199,40531,-16332,116.0,,
+House,congress,420436,17564,20050,-2486,117.0,,
+House,congress,516591,35720,85894,-50174,118.0,,
+House,strength,156694,31058,38901,-7843,,"[0.5, 0.6)",
+House,strength,206873,29117,45677,-16560,,"[0.6, 0.75)",
+House,strength,332393,10592,22955,-12363,,"[0.75, 0.9)",
+House,strength,637569,6716,38942,-32226,,"[0.9, 1.01)",
+House,vote_question,9066,2567,4990,-2423,,,Election of the Speaker
+House,vote_question,427,1,64,-63,,,On Agreeing to Article I of the Resolution
+House,vote_question,427,1,64,-63,,,On Agreeing to Article II of the Resolution
+House,vote_question,431,0,0,0,,,On Agreeing to Title I of the Resolution
+House,vote_question,430,3,77,-74,,,On Agreeing to Title II of the Resolution
+House,vote_question,427,192,3,189,,,On Agreeing to Title III of the Resolution
+House,vote_question,461117,45827,113103,-67276,,,On Agreeing to the Amendment
+House,vote_question,411,115,25,90,,,On Agreeing to the Buck of Colorado Amendment to the Title
+House,vote_question,1266,22,215,-193,,,On Agreeing to the Conference Report
+House,vote_question,431,32,46,-14,,,On Agreeing to the Massie of Kentucky Amendment to the Title
+House,vote_question,844,147,259,-112,,,On Agreeing to the Objection
+House,vote_question,115769,4165,2623,1542,,,On Agreeing to the Resolution
+House,vote_question,2950,0,4,-4,,,"On Agreeing to the Resolution, as Amended"
+House,vote_question,5531,929,1309,-380,,,On Approving the Journal
+House,vote_question,1235,169,29,140,,,On Closing Portions of the Conference
+House,vote_question,430,0,0,0,,,"On Concurring in Senate Amdt with Amdt (Divisions B,C,F,X,Z, titles 2&3 of Division N)"
+House,vote_question,412,51,127,-76,,,"On Concurring in Senate Amdt with Amdt (Except Divisions B, C, E, and F)"
+House,vote_question,431,3,0,3,,,On Concurring in Senate Amdt with Amdt (Remaining Divisions)
+House,vote_question,412,44,135,-91,,,"On Concurring in Senate Amdt with Portion of Amdt Comprising of Divisions B, C, E, and F"
+House,vote_question,403,173,4,169,,,On Concurring in the Senate Amdt with Amdt Specified in Section 4(a) of H. Res. 811
+House,vote_question,416,2,183,-181,,,On Concurring in the Senate Amdt with Amdt Specified in Section 4(a) of H. Res. 891
+House,vote_question,402,1,0,1,,,On Concurring in the Senate Amdt with Amdt Specified in Section 4(b) of H. Res. 811
+House,vote_question,415,1,184,-183,,,On Concurring in the Senate Amdt with Amdt Specified in Section 4(b) of H. Res. 891
+House,vote_question,427,193,14,179,,,On Concurring in the Senate Amendments to the House Amendment
+House,vote_question,1248,212,0,212,,,On Consideration of the Resolution
+House,vote_question,399,24,50,-26,,,On Motion that the Committee Rise
+House,vote_question,11278,696,537,159,,,On Motion to Adjourn
+House,vote_question,1717,3,635,-632,,,On Motion to Commit
+House,vote_question,1681,1010,202,808,,,On Motion to Commit with Instructions
+House,vote_question,856,121,3,118,,,On Motion to Concur in the Senate Adt to the House Adt to the Senate Adt
+House,vote_question,2986,122,138,-16,,,On Motion to Concur in the Senate Amendment
+House,vote_question,423,0,0,0,,,On Motion to Concur in the Senate Amendment With An Amendment
+House,vote_question,2104,486,209,277,,,On Motion to Concur in the Senate Amendment with an Amendment
+House,vote_question,417,81,105,-24,,,On Motion to Concur in the Senate Amendments
+House,vote_question,421,0,0,0,,,On Motion to Concur in the Senate Amendments with an Amendment
+House,vote_question,406,6,35,-29,,,On Motion to Disagree to the Senate Amendments and Request a Conference
+House,vote_question,1261,0,82,-82,,,On Motion to Instruct Conferees
+House,vote_question,421,0,72,-72,,,On Motion to Proceed in Order
+House,vote_question,57862,2583,4614,-2031,,,On Motion to Recommit
+House,vote_question,30889,1620,1613,7,,,On Motion to Recommit with Instructions
+House,vote_question,838,410,0,410,,,On Motion to Reconsider
+House,vote_question,2059,6,183,-177,,,On Motion to Refer
+House,vote_question,422,0,0,0,,,On Motion to Strike Words from the Record
+House,vote_question,12760,9,50,-41,,,On Motion to Suspend the Rules and Agree
+House,vote_question,428,28,7,21,,,On Motion to Suspend the Rules and Agree to the Conference Report
+House,vote_question,1275,1,1,0,,,On Motion to Suspend the Rules and Agree to the Resolution
+House,vote_question,421,0,0,0,,,"On Motion to Suspend the Rules and Agree to the Resolution, as Amended"
+House,vote_question,1641,2,10,-8,,,"On Motion to Suspend the Rules and Agree, As Amended"
+House,vote_question,10312,4,4,0,,,"On Motion to Suspend the Rules and Agree, as Amended"
+House,vote_question,5387,37,32,5,,,On Motion to Suspend the Rules and Concur in the Senate Amendment
+House,vote_question,405,1,1,0,,,On Motion to Suspend the Rules and Concur in the Senate Amendments
+House,vote_question,140464,619,2232,-1613,,,On Motion to Suspend the Rules and Pass
+House,vote_question,4239,427,833,-406,,,On Motion to Suspend the Rules and Pass Certain Bills
+House,vote_question,1255,3,0,3,,,On Motion to Suspend the Rules and Pass Certain Bills and Agree to Certain Resolutions
+House,vote_question,854,67,138,-71,,,On Motion to Suspend the Rules and Pass Certain Bills and Agree to a Resolution
+House,vote_question,429,80,132,-52,,,On Motion to Suspend the Rules and Pass Certain Bills and Concur in a Senate Amendment
+House,vote_question,423,22,18,4,,,On Motion to Suspend the Rules and Pass Certain Bills and Concur in the Senate Amendments
+House,vote_question,158221,710,744,-34,,,"On Motion to Suspend the Rules and Pass, as Amended"
+House,vote_question,8327,664,667,-3,,,On Motion to Table
+House,vote_question,418,204,0,204,,,On Motion to Table the Motion to Postpone to a Day Certain
+House,vote_question,427,0,0,0,,,On Motion to Table the Motion to Refer
+House,vote_question,420,0,10,-10,,,On Motion to go to Conference
+House,vote_question,85253,5015,2540,2475,,,On Ordering the Previous Question
+House,vote_question,847,16,229,-213,,,On Ordering the Previous Question on the Amendment and the Resolution
+House,vote_question,161432,5503,6235,-732,,,On Passage
+House,vote_question,838,136,137,-1,,,"On Passage, Objections of the President to the Contrary Notwithstanding"
+House,vote_question,427,197,10,187,,,On Retaining Title I
+House,vote_question,423,196,7,189,,,On Retaining Title II
+House,vote_question,420,193,8,185,,,On Retaining Title III
+House,vote_question,425,203,3,200,,,On Retaining Title IV
+House,vote_question,427,194,13,181,,,On Retaining Title V
+House,vote_question,427,0,0,0,,,On Retaining Title VI
+House,vote_question,427,0,0,0,,,On Retaining Title VII
+House,vote_question,837,24,317,-293,,,On the Motion to Suspend the Rules and Concur in the Senate Amendment
+House,vote_question,411,0,105,-105,,,"Passage, Objections of the President Not Withstanding"
+House,vote_question,2935,397,14,383,,,"Passage, Objections of the President To The Contrary Notwithstanding"
+House,vote_question,410,0,0,0,,,Table Appeal of the Ruling of the Chair
+House,vote_question,6020,177,15,162,,,Table Motion to Reconsider
+House,vote_question,427,0,0,0,,,Table Motion to Reconsider First Divided Question
+House,vote_question,429,140,27,113,,,Table Motion to Reconsider Second Divided Question
+House,vote_question,410,196,0,196,,,Table Motion to Refer
+House,congress+strength,73727,12854,21938,-9084,116.0,"[0.5, 0.6)",
+House,congress+strength,75125,10318,13361,-3043,116.0,"[0.6, 0.75)",
+House,congress+strength,89292,865,3352,-2487,116.0,"[0.75, 0.9)",
+House,congress+strength,158358,162,1880,-1718,116.0,"[0.9, 1.01)",
+House,congress+strength,36630,8719,5335,3384,117.0,"[0.5, 0.6)",
+House,congress+strength,38409,5057,6605,-1548,117.0,"[0.6, 0.75)",
+House,congress+strength,107311,2319,2291,28,117.0,"[0.75, 0.9)",
+House,congress+strength,238086,1469,5819,-4350,117.0,"[0.9, 1.01)",
+House,congress+strength,46337,9485,11628,-2143,118.0,"[0.5, 0.6)",
+House,congress+strength,93339,13742,25711,-11969,118.0,"[0.6, 0.75)",
+House,congress+strength,135790,7408,17312,-9904,118.0,"[0.75, 0.9)",
+House,congress+strength,241125,5085,31243,-26158,118.0,"[0.9, 1.01)",
+Senate,overall,224977,22128,42835,-20707,,,
+Senate,congress,67954,8309,8706,-397,116.0,,
+Senate,congress,91283,9426,28189,-18763,117.0,,
+Senate,congress,65740,4393,5940,-1547,118.0,,
+Senate,strength,27093,6467,7438,-971,,"[0.5, 0.6)",
+Senate,strength,53705,8217,15076,-6859,,"[0.6, 0.75)",
+Senate,strength,57584,6659,17175,-10516,,"[0.75, 0.9)",
+Senate,strength,86595,785,3146,-2361,,"[0.9, 1.01)",
+Senate,vote_question,300,138,2,136,,,Guilty or Not Guilty
+Senate,vote_question,4513,252,769,-517,,,On Cloture on the Motion to Proceed
+Senate,vote_question,1111,380,103,277,,,On Overriding the Veto
+Senate,vote_question,6662,171,393,-222,,,On Passage of the Bill
+Senate,vote_question,29039,3220,7059,-3839,,,On the Amendment
+Senate,vote_question,73708,6302,12702,-6400,,,On the Cloture Motion
+Senate,vote_question,294,16,94,-78,,,On the Concurrent Resolution
+Senate,vote_question,390,18,52,-34,,,On the Conference Report
+Senate,vote_question,494,106,0,106,,,On the Decision of the Chair
+Senate,vote_question,4276,888,874,14,,,On the Joint Resolution
+Senate,vote_question,11713,1622,2517,-895,,,On the Motion
+Senate,vote_question,374,10,2,8,,,On the Motion for Attendance
+Senate,vote_question,599,117,256,-139,,,On the Motion to Adjourn
+Senate,vote_question,3595,279,1424,-1145,,,On the Motion to Discharge
+Senate,vote_question,6406,917,739,178,,,On the Motion to Proceed
+Senate,vote_question,193,96,7,89,,,On the Motion to Reconsider
+Senate,vote_question,193,19,22,-3,,,On the Motion to Refer
+Senate,vote_question,5453,540,1265,-725,,,On the Motion to Table
+Senate,vote_question,97,0,0,0,,,On the Motion to Table the Motion to Recommit
+Senate,vote_question,72960,6817,14387,-7570,,,On the Nomination
+Senate,vote_question,198,37,11,26,,,On the Objection
+Senate,vote_question,293,4,46,-42,,,On the Point of Order
+Senate,vote_question,1348,5,107,-102,,,On the Resolution
+Senate,vote_question,768,174,4,170,,,On the Resolution of Ratification
+Senate,congress+strength,14913,4088,3806,282,116.0,"[0.5, 0.6)",
+Senate,congress+strength,15211,3105,3212,-107,116.0,"[0.6, 0.75)",
+Senate,congress+strength,9642,960,1599,-639,116.0,"[0.75, 0.9)",
+Senate,congress+strength,28188,156,89,67,116.0,"[0.9, 1.01)",
+Senate,congress+strength,8157,1385,2845,-1460,117.0,"[0.5, 0.6)",
+Senate,congress+strength,20584,3220,8956,-5736,117.0,"[0.6, 0.75)",
+Senate,congress+strength,29592,4376,13706,-9330,117.0,"[0.75, 0.9)",
+Senate,congress+strength,32950,445,2682,-2237,117.0,"[0.9, 1.01)",
+Senate,congress+strength,4023,994,787,207,118.0,"[0.5, 0.6)",
+Senate,congress+strength,17910,1892,2908,-1016,118.0,"[0.6, 0.75)",
+Senate,congress+strength,18350,1323,1870,-547,118.0,"[0.75, 0.9)",
+Senate,congress+strength,25457,184,375,-191,118.0,"[0.9, 1.01)",
